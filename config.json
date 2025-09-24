@@ -1,0 +1,8 @@
+{
+     "mcpServers": {
+       "account-query": {
+         "command": "node",
+         "args": ["C:\\Users\\STAR_89\\OneDrive\\Desktop\\CloudJunction\\AgentJunction MCP\\mcpserver.js"]
+       }
+     }
+   }
